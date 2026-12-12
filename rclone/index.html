@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>shavkat-rclone — personal backup client</title>
+<style>
+ body{max-width:42rem;margin:4rem auto;padding:0 1.25rem;
+      font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;
+      color:#191919;background:#fff}
+ h1{font-size:1.5rem;margin:0 0 .35rem}
+ .sub{color:#5a5f66;margin:0 0 2rem}
+ h2{font-size:1.05rem;margin:2rem 0 .5rem}
+ ul{padding-left:1.2rem} li{margin:.3rem 0}
+ a{color:#257de0} code{background:#f2f4f7;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #d8dce1;color:#5a5f66;font-size:.9rem}
+</style>
+</head>
+<body>
+<h1>shavkat-rclone</h1>
+<p class="sub">A personal-use backup client for one person's own Google Drive.</p>
+
+<h2>What this is</h2>
+<p><strong>shavkat-rclone</strong> is a private OAuth client registered so that
+<a href="https://rclone.org/">rclone</a>, an open-source file-transfer tool, can copy its
+owner's own research files to the owner's own Google Drive account.</p>
+
+<h2>Who uses it</h2>
+<p>One person: the owner of this domain. The client is not distributed, not offered as a
+service, and has no other users. It runs only as a command-line tool on the owner's own
+computers.</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Uploads a copy of the owner's research directory to the owner's Google Drive.</li>
+  <li>Lists and downloads those same files when a backup has to be restored.</li>
+  <li>Touches no account other than the one that authorises it.</li>
+</ul>
+
+<h2>Privacy</h2>
+<p>No data is collected, stored on any server, or shared with anyone.
+See the <a href="privacy.html">privacy policy</a>.</p>
+
+<footer>
+  Maintained on <a href="https://github.com/Kushimboev">GitHub</a>.
+  Last updated 12 December 2026.
+</footer>
+</body>
+</html>
